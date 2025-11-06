@@ -1,0 +1,14 @@
+C:\Users\452456624\Documents\trabalhoeentrega\obj\Debug\net8.0\trabalhoeentrega.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\452456624\Documents\trabalhoeentrega\obj\Debug\net8.0\trabalhoeentrega.AssemblyInfoInputs.cache
+C:\Users\452456624\Documents\trabalhoeentrega\obj\Debug\net8.0\trabalhoeentrega.AssemblyInfo.cs
+C:\Users\452456624\Documents\trabalhoeentrega\obj\Debug\net8.0\trabalhoeentrega.csproj.CoreCompileInputs.cache
+C:\Users\452456624\Documents\trabalhoeentrega\bin\Debug\net8.0\trabalhoeentrega.exe
+C:\Users\452456624\Documents\trabalhoeentrega\bin\Debug\net8.0\trabalhoeentrega.deps.json
+C:\Users\452456624\Documents\trabalhoeentrega\bin\Debug\net8.0\trabalhoeentrega.runtimeconfig.json
+C:\Users\452456624\Documents\trabalhoeentrega\bin\Debug\net8.0\trabalhoeentrega.dll
+C:\Users\452456624\Documents\trabalhoeentrega\bin\Debug\net8.0\trabalhoeentrega.pdb
+C:\Users\452456624\Documents\trabalhoeentrega\obj\Debug\net8.0\trabalhoeentrega.dll
+C:\Users\452456624\Documents\trabalhoeentrega\obj\Debug\net8.0\refint\trabalhoeentrega.dll
+C:\Users\452456624\Documents\trabalhoeentrega\obj\Debug\net8.0\trabalhoeentrega.pdb
+C:\Users\452456624\Documents\trabalhoeentrega\obj\Debug\net8.0\trabalhoeentrega.genruntimeconfig.cache
+C:\Users\452456624\Documents\trabalhoeentrega\obj\Debug\net8.0\ref\trabalhoeentrega.dll
